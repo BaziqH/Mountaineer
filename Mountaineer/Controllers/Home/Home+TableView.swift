@@ -8,34 +8,35 @@ extension HomeVC: UITableViewDelegate, UITableViewDataSource{
     }
     
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        if section == 1 {
-            return infoArr.count
-        } else {
-            return 1
-        }
+        1
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         if indexPath.section == 0 {
-            return loadHeadingTVuCell(indexPath)
+            return loadSearchBarTVuCell(indexPath)
         } else {
-            return loadInfoTVuCell(indexPath)
+            return loadPlacesTVuCell(indexPath)
         }
     }
 }
 //MARK: - LOAD CELLS
 extension HomeVC{
-    func loadHeadingTVuCell(_ indexPath: IndexPath)->UITableViewCell{
-        guard let cell = homeTableView.dequeueReusableCell(withIdentifier: "HeadingTVuCell", for: indexPath) as? HeadingTVuCell else {
-            return HeadingTVuCell()
+    func loadSearchBarTVuCell(_ indexPath: IndexPath)->UITableViewCell{
+        guard let cell = homeTableView.dequeueReusableCell(withIdentifier: "SearchBarTVuCell", for: indexPath) as? SearchBarTVuCell else {
+            return SearchBarTVuCell()
         }
         return cell
     }
-    func loadInfoTVuCell(_ indexPath: IndexPath)->UITableViewCell{
-        guard let cell = homeTableView.dequeueReusableCell(withIdentifier: "InfoTVuCell", for: indexPath) as? InfoTVuCell else {
-            return InfoTVuCell()
+    func loadPlacesTVuCell(_ indexPath: IndexPath)->UITableViewCell{
+        guard let cell = homeTableView.dequeueReusableCell(withIdentifier: "PlacesTVuCell", for: indexPath) as? PlacesTVuCell else {
+            return PlacesTVuCell()
         }
-        cell.configure(model: infoArr[indexPath.row])
+        cell.selectPlace = { [weak self] in
+            let storyboard = UIStoryboard(name: "Main", bundle: nil)
+            if let vc = storyboard.instantiateViewController(withIdentifier: "PlaceVC") as? PlaceVC {
+                self?.navigationController?.pushViewController(vc, animated: true)
+            }
+        }
         return cell
     }
 }
@@ -51,10 +52,10 @@ extension HomeVC{
     }
     //MARK: - REGISTER NIBS
     func registerNibs(){
-        let headingNib = UINib(nibName: "HeadingTVuCell", bundle: nil)
-        homeTableView.register(headingNib, forCellReuseIdentifier: "HeadingTVuCell")
+        let searchNib = UINib(nibName: "SearchBarTVuCell", bundle: nil)
+        homeTableView.register(searchNib, forCellReuseIdentifier: "SearchBarTVuCell")
         
-        let infoNib = UINib(nibName: "InfoTVuCell", bundle: nil)
-        homeTableView.register(infoNib, forCellReuseIdentifier: "InfoTVuCell")
+        let placesNib = UINib(nibName: "PlacesTVuCell", bundle: nil)
+        homeTableView.register(placesNib, forCellReuseIdentifier: "PlacesTVuCell")
     }
 }

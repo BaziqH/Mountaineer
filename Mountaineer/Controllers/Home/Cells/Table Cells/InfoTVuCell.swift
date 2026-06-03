@@ -16,12 +16,12 @@ class InfoTVuCell: UITableViewCell {
         // Initialization code
     }
     //MARK: - CONFIGURE
-    func configure(model: InfoModel){
-        infoIcon.image = UIImage(named: model.image)
-        infoLabel.text = model.infoLabel
-        infoDes.text = model.infoDesc
-        checkLabel1.text = model.checkLabel1
-        checkLabel2.text = model.checkLabel2
-        checkLabel3.text = model.checkLabel3
-    }
+//    func configure(model: InfoModel){
+//        infoIcon.image = UIImage(named: model.image)
+//        infoLabel.text = model.infoLabel
+//        infoDes.text = model.infoDesc
+//        checkLabel1.text = model.checkLabel1
+//        checkLabel2.text = model.checkLabel2
+//        checkLabel3.text = model.checkLabel3
+//    }
 }

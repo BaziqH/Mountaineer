@@ -2,21 +2,19 @@
 /********** Developed by Drudots Technology **********/
 /******** https://www.drudotstech.com **********/
 //
-    
-
-import UIKit
 
 class PlaceInfoTVuCell: UITableViewCell {
-
+//MARK: - OUTLETS
+    @IBOutlet weak var imageHeight: NSLayoutConstraint!
+    
+    //MARK: - VARIABLES
+    var backTap: (()->Void)?
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
     }
-
-    override func setSelected(_ selected: Bool, animated: Bool) {
-        super.setSelected(selected, animated: animated)
-
-        // Configure the view for the selected state
-    }
     
+//    @IBAction func backTapped(_ sender: Any) {
+//        backTap?()
+//    }
 }

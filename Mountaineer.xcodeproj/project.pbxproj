@@ -6,6 +6,36 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0024C75C2FB2E36400BA0BEC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7512FB2E36400BA0BEC /* Assets.xcassets */; };
+		0024C75E2FB2E36400BA0BEC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7542FB2E36400BA0BEC /* LaunchScreen.storyboard */; };
+		0024C75F2FB2E36400BA0BEC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7562FB2E36400BA0BEC /* Main.storyboard */; };
+		0024C7602FB2E36400BA0BEC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7502FB2E36400BA0BEC /* AppDelegate.swift */; };
+		0024C7622FB2E36400BA0BEC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7582FB2E36400BA0BEC /* SceneDelegate.swift */; };
+		0024C76A2FB2E38700BA0BEC /* FadedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7642FB2E38700BA0BEC /* FadedImage.swift */; };
+		0024C76B2FB2E38700BA0BEC /* ColorExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7652FB2E38700BA0BEC /* ColorExtensions.swift */; };
+		0024C76C2FB2E38700BA0BEC /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7662FB2E38700BA0BEC /* Constants.swift */; };
+		0024C76D2FB2E38700BA0BEC /* CompositionalLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7682FB2E38700BA0BEC /* CompositionalLayout.swift */; };
+		0024C76E2FB2E38700BA0BEC /* DesignableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7672FB2E38700BA0BEC /* DesignableView.swift */; };
+		0024C77C2FB2E39D00BA0BEC /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7752FB2E39D00BA0BEC /* HomeVC.swift */; };
+		0024C77E2FB2E39D00BA0BEC /* Home+TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7762FB2E39D00BA0BEC /* Home+TableView.swift */; };
+		0024C7832FB2E3C500BA0BEC /* MountaineerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7802FB2E3C500BA0BEC /* MountaineerUITests.swift */; };
+		0024C7842FB2E3C500BA0BEC /* MountaineerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7812FB2E3C500BA0BEC /* MountaineerUITestsLaunchTests.swift */; };
+		0024C7872FB2E3C500BA0BEC /* MountaineerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7852FB2E3C500BA0BEC /* MountaineerTests.swift */; };
+		0024C78A2FB2E6C200BA0BEC /* SearchBarTVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7892FB2E6C200BA0BEC /* SearchBarTVuCell.xib */; };
+		0024C78B2FB2E6C200BA0BEC /* SearchBarTVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7882FB2E6C200BA0BEC /* SearchBarTVuCell.swift */; };
+		0024C78E2FB2E96700BA0BEC /* PlacesTVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0024C78D2FB2E96700BA0BEC /* PlacesTVuCell.xib */; };
+		0024C78F2FB2E96700BA0BEC /* PlacesTVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C78C2FB2E96700BA0BEC /* PlacesTVuCell.swift */; };
+		0024C7982FB2F18D00BA0BEC /* PlaceCVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7962FB2F18D00BA0BEC /* PlaceCVuCell.xib */; };
+		0024C7992FB2F18D00BA0BEC /* PlaceCVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7952FB2F18D00BA0BEC /* PlaceCVuCell.swift */; };
+		0024C7AF2FB2F38100BA0BEC /* PlaceInfoTVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0024C7AA2FB2F38100BA0BEC /* PlaceInfoTVuCell.xib */; };
+		0024C7B02FB2F38100BA0BEC /* PlaceInfoTVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7A92FB2F38100BA0BEC /* PlaceInfoTVuCell.swift */; };
+		0024C7B12FB2F38100BA0BEC /* PlaceVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0024C7AD2FB2F38100BA0BEC /* PlaceVC.swift */; };
+		009A0DE42FB3024500DE9F03 /* Place+TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009A0DE32FB3023D00DE9F03 /* Place+TableView.swift */; };
+		009E26372FB34AFB0081CFB6 /* TouchPassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009E26362FB34AFB0081CFB6 /* TouchPassView.swift */; };
+		00DFE5CD2FD00C100024D939 /* Mountaineer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 00DFE5CA2FD00C100024D939 /* Mountaineer.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		0024C7292FB2E32500BA0BEC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,38 +57,35 @@
 		0024C70F2FB2E32200BA0BEC /* Mountaineer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mountaineer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0024C7282FB2E32500BA0BEC /* MountaineerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MountaineerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0024C7322FB2E32500BA0BEC /* MountaineerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MountaineerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0024C7502FB2E36400BA0BEC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0024C7512FB2E36400BA0BEC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0024C7522FB2E36400BA0BEC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0024C7532FB2E36400BA0BEC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0024C7552FB2E36400BA0BEC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		0024C7582FB2E36400BA0BEC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		0024C7642FB2E38700BA0BEC /* FadedImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FadedImage.swift; sourceTree = "<group>"; };
+		0024C7652FB2E38700BA0BEC /* ColorExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtensions.swift; sourceTree = "<group>"; };
+		0024C7662FB2E38700BA0BEC /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		0024C7672FB2E38700BA0BEC /* DesignableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignableView.swift; sourceTree = "<group>"; };
+		0024C7682FB2E38700BA0BEC /* CompositionalLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionalLayout.swift; sourceTree = "<group>"; };
+		0024C7752FB2E39D00BA0BEC /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
+		0024C7762FB2E39D00BA0BEC /* Home+TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Home+TableView.swift"; sourceTree = "<group>"; };
+		0024C7802FB2E3C500BA0BEC /* MountaineerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountaineerUITests.swift; sourceTree = "<group>"; };
+		0024C7812FB2E3C500BA0BEC /* MountaineerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountaineerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		0024C7852FB2E3C500BA0BEC /* MountaineerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountaineerTests.swift; sourceTree = "<group>"; };
+		0024C7882FB2E6C200BA0BEC /* SearchBarTVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarTVuCell.swift; sourceTree = "<group>"; };
+		0024C7892FB2E6C200BA0BEC /* SearchBarTVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SearchBarTVuCell.xib; sourceTree = "<group>"; };
+		0024C78C2FB2E96700BA0BEC /* PlacesTVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesTVuCell.swift; sourceTree = "<group>"; };
+		0024C78D2FB2E96700BA0BEC /* PlacesTVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PlacesTVuCell.xib; sourceTree = "<group>"; };
+		0024C7952FB2F18D00BA0BEC /* PlaceCVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceCVuCell.swift; sourceTree = "<group>"; };
+		0024C7962FB2F18D00BA0BEC /* PlaceCVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PlaceCVuCell.xib; sourceTree = "<group>"; };
+		0024C7A92FB2F38100BA0BEC /* PlaceInfoTVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceInfoTVuCell.swift; sourceTree = "<group>"; };
+		0024C7AA2FB2F38100BA0BEC /* PlaceInfoTVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PlaceInfoTVuCell.xib; sourceTree = "<group>"; };
+		0024C7AD2FB2F38100BA0BEC /* PlaceVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceVC.swift; sourceTree = "<group>"; };
+		009A0DE32FB3023D00DE9F03 /* Place+TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Place+TableView.swift"; sourceTree = "<group>"; };
+		009E26362FB34AFB0081CFB6 /* TouchPassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchPassView.swift; sourceTree = "<group>"; };
+		00DFE5CC2FD00C100024D939 /* Mountaineer.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Mountaineer.xcdatamodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		0024C73A2FB2E32600BA0BEC /* Exceptions for "Mountaineer" folder in "Mountaineer" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 0024C70E2FB2E32200BA0BEC /* Mountaineer */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		0024C7112FB2E32200BA0BEC /* Mountaineer */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				0024C73A2FB2E32600BA0BEC /* Exceptions for "Mountaineer" folder in "Mountaineer" target */,
-			);
-			path = Mountaineer;
-			sourceTree = "<group>";
-		};
-		0024C72B2FB2E32500BA0BEC /* MountaineerTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MountaineerTests;
-			sourceTree = "<group>";
-		};
-		0024C7352FB2E32500BA0BEC /* MountaineerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MountaineerUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		0024C70C2FB2E32200BA0BEC /* Frameworks */ = {
@@ -88,9 +115,9 @@
 		0024C7062FB2E32200BA0BEC = {
 			isa = PBXGroup;
 			children = (
-				0024C7112FB2E32200BA0BEC /* Mountaineer */,
-				0024C72B2FB2E32500BA0BEC /* MountaineerTests */,
-				0024C7352FB2E32500BA0BEC /* MountaineerUITests */,
+				0024C75A2FB2E36400BA0BEC /* Mountaineer */,
+				0024C7862FB2E3C500BA0BEC /* MountaineerTests */,
+				0024C7822FB2E3C500BA0BEC /* MountaineerUITests */,
 				0024C7102FB2E32200BA0BEC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +130,167 @@
 				0024C7322FB2E32500BA0BEC /* MountaineerUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		0024C74B2FB2E36400BA0BEC /* AppDelegates */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7582FB2E36400BA0BEC /* SceneDelegate.swift */,
+				0024C7502FB2E36400BA0BEC /* AppDelegate.swift */,
+			);
+			path = AppDelegates;
+			sourceTree = "<group>";
+		};
+		0024C74C2FB2E36400BA0BEC /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7782FB2E39D00BA0BEC /* Home */,
+				0024C7AE2FB2F38100BA0BEC /* Place */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		0024C74D2FB2E36400BA0BEC /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7512FB2E36400BA0BEC /* Assets.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		0024C74E2FB2E36400BA0BEC /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7542FB2E36400BA0BEC /* LaunchScreen.storyboard */,
+				0024C7562FB2E36400BA0BEC /* Main.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		0024C74F2FB2E36400BA0BEC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0024C74D2FB2E36400BA0BEC /* Assets */,
+				0024C74E2FB2E36400BA0BEC /* Storyboard */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0024C75A2FB2E36400BA0BEC /* Mountaineer */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7692FB2E38700BA0BEC /* Globals */,
+				0024C74B2FB2E36400BA0BEC /* AppDelegates */,
+				00DFE5CB2FD00C100024D939 /* Model */,
+				0024C74F2FB2E36400BA0BEC /* Views */,
+				0024C74C2FB2E36400BA0BEC /* Controllers */,
+				0024C7522FB2E36400BA0BEC /* Info.plist */,
+			);
+			path = Mountaineer;
+			sourceTree = "<group>";
+		};
+		0024C7692FB2E38700BA0BEC /* Globals */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7642FB2E38700BA0BEC /* FadedImage.swift */,
+				0024C7652FB2E38700BA0BEC /* ColorExtensions.swift */,
+				0024C7662FB2E38700BA0BEC /* Constants.swift */,
+				0024C7672FB2E38700BA0BEC /* DesignableView.swift */,
+				0024C7682FB2E38700BA0BEC /* CompositionalLayout.swift */,
+				009E26362FB34AFB0081CFB6 /* TouchPassView.swift */,
+			);
+			path = Globals;
+			sourceTree = "<group>";
+		};
+		0024C7732FB2E39D00BA0BEC /* Table Cells */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7882FB2E6C200BA0BEC /* SearchBarTVuCell.swift */,
+				0024C7892FB2E6C200BA0BEC /* SearchBarTVuCell.xib */,
+				0024C78C2FB2E96700BA0BEC /* PlacesTVuCell.swift */,
+				0024C78D2FB2E96700BA0BEC /* PlacesTVuCell.xib */,
+			);
+			path = "Table Cells";
+			sourceTree = "<group>";
+		};
+		0024C7742FB2E39D00BA0BEC /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7972FB2F18D00BA0BEC /* Collection Cells */,
+				0024C7732FB2E39D00BA0BEC /* Table Cells */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		0024C7782FB2E39D00BA0BEC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7742FB2E39D00BA0BEC /* Cells */,
+				0024C7752FB2E39D00BA0BEC /* HomeVC.swift */,
+				0024C7762FB2E39D00BA0BEC /* Home+TableView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		0024C7822FB2E3C500BA0BEC /* MountaineerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7802FB2E3C500BA0BEC /* MountaineerUITests.swift */,
+				0024C7812FB2E3C500BA0BEC /* MountaineerUITestsLaunchTests.swift */,
+			);
+			path = MountaineerUITests;
+			sourceTree = "<group>";
+		};
+		0024C7862FB2E3C500BA0BEC /* MountaineerTests */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7852FB2E3C500BA0BEC /* MountaineerTests.swift */,
+			);
+			path = MountaineerTests;
+			sourceTree = "<group>";
+		};
+		0024C7972FB2F18D00BA0BEC /* Collection Cells */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7952FB2F18D00BA0BEC /* PlaceCVuCell.swift */,
+				0024C7962FB2F18D00BA0BEC /* PlaceCVuCell.xib */,
+			);
+			path = "Collection Cells";
+			sourceTree = "<group>";
+		};
+		0024C7AB2FB2F38100BA0BEC /* Table Cells */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7A92FB2F38100BA0BEC /* PlaceInfoTVuCell.swift */,
+				0024C7AA2FB2F38100BA0BEC /* PlaceInfoTVuCell.xib */,
+			);
+			path = "Table Cells";
+			sourceTree = "<group>";
+		};
+		0024C7AC2FB2F38100BA0BEC /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7AB2FB2F38100BA0BEC /* Table Cells */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		0024C7AE2FB2F38100BA0BEC /* Place */ = {
+			isa = PBXGroup;
+			children = (
+				0024C7AC2FB2F38100BA0BEC /* Cells */,
+				0024C7AD2FB2F38100BA0BEC /* PlaceVC.swift */,
+				009A0DE32FB3023D00DE9F03 /* Place+TableView.swift */,
+			);
+			path = Place;
+			sourceTree = "<group>";
+		};
+		00DFE5CB2FD00C100024D939 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				00DFE5CA2FD00C100024D939 /* Mountaineer.xcdatamodeld */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,9 +307,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				0024C7112FB2E32200BA0BEC /* Mountaineer */,
 			);
 			name = Mountaineer;
 			packageProductDependencies = (
@@ -143,9 +328,6 @@
 			dependencies = (
 				0024C72A2FB2E32500BA0BEC /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				0024C72B2FB2E32500BA0BEC /* MountaineerTests */,
-			);
 			name = MountaineerTests;
 			packageProductDependencies = (
 			);
@@ -165,9 +347,6 @@
 			);
 			dependencies = (
 				0024C7342FB2E32500BA0BEC /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				0024C7352FB2E32500BA0BEC /* MountaineerUITests */,
 			);
 			name = MountaineerUITests;
 			packageProductDependencies = (
@@ -225,6 +404,13 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0024C75C2FB2E36400BA0BEC /* Assets.xcassets in Resources */,
+				0024C75E2FB2E36400BA0BEC /* LaunchScreen.storyboard in Resources */,
+				0024C7982FB2F18D00BA0BEC /* PlaceCVuCell.xib in Resources */,
+				0024C7AF2FB2F38100BA0BEC /* PlaceInfoTVuCell.xib in Resources */,
+				0024C75F2FB2E36400BA0BEC /* Main.storyboard in Resources */,
+				0024C78E2FB2E96700BA0BEC /* PlacesTVuCell.xib in Resources */,
+				0024C78A2FB2E6C200BA0BEC /* SearchBarTVuCell.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +435,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0024C7602FB2E36400BA0BEC /* AppDelegate.swift in Sources */,
+				00DFE5CD2FD00C100024D939 /* Mountaineer.xcdatamodeld in Sources */,
+				0024C76A2FB2E38700BA0BEC /* FadedImage.swift in Sources */,
+				0024C76B2FB2E38700BA0BEC /* ColorExtensions.swift in Sources */,
+				009A0DE42FB3024500DE9F03 /* Place+TableView.swift in Sources */,
+				0024C7992FB2F18D00BA0BEC /* PlaceCVuCell.swift in Sources */,
+				0024C76C2FB2E38700BA0BEC /* Constants.swift in Sources */,
+				0024C77C2FB2E39D00BA0BEC /* HomeVC.swift in Sources */,
+				0024C7B02FB2F38100BA0BEC /* PlaceInfoTVuCell.swift in Sources */,
+				0024C7B12FB2F38100BA0BEC /* PlaceVC.swift in Sources */,
+				0024C78B2FB2E6C200BA0BEC /* SearchBarTVuCell.swift in Sources */,
+				009E26372FB34AFB0081CFB6 /* TouchPassView.swift in Sources */,
+				0024C77E2FB2E39D00BA0BEC /* Home+TableView.swift in Sources */,
+				0024C76D2FB2E38700BA0BEC /* CompositionalLayout.swift in Sources */,
+				0024C76E2FB2E38700BA0BEC /* DesignableView.swift in Sources */,
+				0024C7622FB2E36400BA0BEC /* SceneDelegate.swift in Sources */,
+				0024C78F2FB2E96700BA0BEC /* PlacesTVuCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +459,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0024C7872FB2E3C500BA0BEC /* MountaineerTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +467,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0024C7832FB2E3C500BA0BEC /* MountaineerUITests.swift in Sources */,
+				0024C7842FB2E3C500BA0BEC /* MountaineerUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -281,6 +487,25 @@
 		};
 /* End PBXTargetDependency section */
 
+/* Begin PBXVariantGroup section */
+		0024C7542FB2E36400BA0BEC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0024C7532FB2E36400BA0BEC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		0024C7562FB2E36400BA0BEC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0024C7552FB2E36400BA0BEC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		0024C73C2FB2E32600BA0BEC /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -291,11 +516,12 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Mountaineer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Mountaineer;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -303,6 +529,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Drudotstech.Mountaineer;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -318,11 +548,12 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Mountaineer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Mountaineer;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -330,6 +561,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Drudotstech.Mountaineer;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -563,6 +798,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		00DFE5CA2FD00C100024D939 /* Mountaineer.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				00DFE5CC2FD00C100024D939 /* Mountaineer.xcdatamodel */,
+			);
+			currentVersion = 00DFE5CC2FD00C100024D939 /* Mountaineer.xcdatamodel */;
+			path = Mountaineer.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 0024C7072FB2E32200BA0BEC /* Project object */;
 }
